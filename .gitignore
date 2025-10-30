@@ -1,0 +1,6 @@
+.env
+node_modules/
+backend/venv/
+backend/models/*.pkl
+!backend/models/.gitkeep
+
